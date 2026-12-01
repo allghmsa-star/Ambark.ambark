@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">تعبئة الرصيد</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">تعبئة الرصيد</string>
+    <string name="home_welcome">أهلاً بك</string>
+    <string name="home_subtitle">اختر طريقة تعبئة الرصيد</string>
+    <string name="option_select_carrier_title">اختيار شركة الاتصال</string>
+    <string name="option_select_carrier_subtitle">اختر الشبكة الخاصة بك</string>
+    <string name="option_scan_barcode_title">قراءة الباركود</string>
+    <string name="option_scan_barcode_subtitle">امسح الرمز لشحن الرصيد</string>
+    <string name="history_section_title">سجل العمليات</string>
+    <string name="history_empty_title">لا توجد عمليات مسجلة بعد</string>
+    <string name="history_empty_subtitle">تظهر هنا عمليات تجهيز أكواد التعبئة بدون حفظ أرقام الكروت</string>
+    <string name="history_clear_button">مسح السجل</string>
+    <string name="about_app_desc">معلومات التطبيق</string>
+    <string name="about_dialog_title">عن التطبيق والخصوصية</string>
+    <string name="about_dialog_body">يعمل التطبيق محلياً بالكامل دون الحاجة إلى اتصال بالإنترنت. يقوم بتجهيز كود التعبئة وفتح تطبيق الاتصال الأصلي دون تنفيذ المكالمة تلقائياً، ولا يحفظ أرقام الكروت في السجل.</string>
+    <string name="action_close">إغلاق</string>
+
+    <!-- Carrier Selection -->
+    <string name="carrier_screen_title">اختيار شركة الاتصال</string>
+    <string name="carrier_screen_subtitle">اختر شبكة الاتصالات الخاصة بك لتجهيز كود التعبئة</string>
+    <string name="carrier_libyana_name">ليبيانا</string>
+    <string name="carrier_libyana_desc">شركة ليبيانا للهاتف المحمول</string>
+    <string name="carrier_almadar_name">المدار الجديد</string>
+    <string name="carrier_almadar_desc">شركة المدار الجديد للاتصالات</string>
+    <string name="carrier_ussd_prefix_label">صيغة كود التعبئة:</string>
+
+    <!-- Recharge Entry -->
+    <string name="recharge_screen_title">تجهيز التعبئة</string>
+    <string name="recharge_card_label">رقم الكرت</string>
+    <string name="recharge_card_placeholder">أدخل الأرقام الموجودة على الكرت</string>
+    <string name="recharge_card_hint_digits_only">يقبل الأرقام فقط مع الحفاظ على الأصفار في البداية</string>
+    <string name="recharge_error_empty">يرجى إدخال رقم الكرت أولاً</string>
+    <string name="recharge_error_non_digits">يجب أن يتكون رقم الكرت من أرقام إنجليزية فقط (0–9) دون أحرف أو رموز</string>
+    <string name="recharge_ussd_preview_label">كود الاتصال الذي سيتم تجهيزه</string>
+    <string name="recharge_prepare_button">تجهيز التعبئة</string>
+    <string name="recharge_scan_instead_button">قراءة الباركود بالكاميرا</string>
+    <string name="recharge_dial_launched_notice">تم تجهيز كود التعبئة وفتح تطبيق الاتصال. اضغط على زر الاتصال في شاشة الهاتف لإتمام الشحن.</string>
+    <string name="recharge_dial_failed_notice">تعذر العثور على تطبيق اتصال على الجهاز أو تعذر فتح شاشة الاتصال.</string>
+
+    <!-- Barcode Scanner -->
+    <string name="scanner_screen_title">قراءة الباركود</string>
+    <string name="scanner_instruction">وجّه الكاميرا الخلفية نحو باركود الكرت للقراءة التلقائية</string>
+    <string name="scanner_paused_notice">تم إيقاف المسح مؤقتاً</string>
+    <string name="scanner_stop_button">إيقاف المسح</string>
+    <string name="scanner_resume_button">استئناف المسح</string>
+    <string name="scanner_manual_entry_button">الإدخال اليدوي</string>
+    <string name="scanner_back_button">رجوع</string>
+    <string name="scanner_torch_toggle">تشغيل أو إيقاف الفلاش</string>
+    <string name="scanner_permission_title">صلاحية الكاميرا مطلوبة</string>
+    <string name="scanner_permission_body">نحتاج إلى استخدام الكاميرا لقراءة باركود كرت التعبئة محلياً على جهازك فقط. يمكنك أيضاً إدخال الرقم يدوياً.</string>
+    <string name="scanner_permission_grant_button">منح صلاحية الكاميرا</string>
+    <string name="scanner_permission_settings_button">فتح إعدادات التطبيق</string>
+    <string name="scanner_camera_error">تعذر تشغيل الكاميرا على هذا الجهاز. يمكنك استخدام الإدخال اليدوي.</string>
+    <string name="scanner_result_title">البيانات المقروءة من الباركود</string>
+    <string name="scanner_result_format_label">صيغة الرمز:</string>
+    <string name="scanner_result_numeric_hint">تتكون هذه البيانات من أرقام فقط. يمكنك مراجعتها ثم اختيار شركة الاتصال لاستخدامها كرقم كرت.</string>
+    <string name="scanner_result_non_numeric_warning">تحتوي البيانات المقروءة على أحرف أو رموز أو تنسيق غير معروف، لذلك لم يتم استخراج رقم كرت تلقائياً.</string>
+    <string name="scanner_choose_carrier_label">اختر شركة الاتصال للمراجعة والتجهيز:</string>
+    <string name="scanner_rescan_button">مسح رمز آخر</string>
+    <string name="scanner_use_with_libyana">مراجعة مع ليبيانا</string>
+    <string name="scanner_use_with_almadar">مراجعة مع المدار الجديد</string>
+
+    <!-- Statuses in History -->
+    <string name="status_dial_launched">تم تجهيز الكود وفتح شاشة الاتصال</string>
+    <string name="status_dial_failed">تعذر فتح تطبيق الاتصال</string>
+    <string name="status_prepared">تم تجهيز كود الاتصال</string>
+</resources>

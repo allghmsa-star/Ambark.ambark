@@ -1,0 +1,6 @@
+{
+  "name": "تعبئة الرصيد",
+  "description": "تطبيق أندرويد محلي لتعبئة رصيد ليبيانا والمدار الجديد عبر إدخال رقم الكرت أو قراءة الباركود بالكاميرا وتجهيز كود الاتصال دون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
